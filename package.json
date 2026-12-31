@@ -1,0 +1,12 @@
+{
+  "name": "2d-reactive-terrain-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "フミアト — 7つの地面が、7つの忘れかたをする純2Dの地形ゲームとラボ",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node tools/serve.mjs 8123",
+    "test": "node --test"
+  }
+}
